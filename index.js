@@ -5,7 +5,7 @@ import cors from 'cors';
 import todosRouter from './routers/todos.js';
 
 const app = express();
-const PORT = 5001;
+const PORT = process.env.PORT || 5001;
 
 // MongoDB 연결 문자열 (환경변수 우선, 기본 로컬)
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/todo-app';
