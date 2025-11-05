@@ -72,8 +72,8 @@ const mongooseOptions = {
   serverSelectionTimeoutMS: 30000, // 30초
   connectTimeoutMS: 30000, // 30초
   socketTimeoutMS: 45000, // 45초
-  bufferMaxEntries: 0, // 버퍼링 비활성화 (연결 전 쿼리 거부)
-  bufferCommands: false, // 버퍼링 비활성화
+  // bufferMaxEntries는 Mongoose 8.x에서 지원되지 않음
+  // bufferCommands는 기본값 사용
 };
 
 // DB 연결 시도 (서버는 이미 시작됨)
